@@ -146,7 +146,7 @@ function garevna_papers () {
 			if (this.options[i].filter == 'year') {
 				var d = new Date();
 				var current_year = d.getFullYear();
-				garevna_lib.createPromptWin ("Год публикации", get_year, 'number', '2013', '1985', current_year);
+				garevna_lib.createPromptWin ("Год публикации", get_year, 'number', '2013', '2004', current_year);
 				//var $year = prompt("Год публикации", "2013");
 				
 				// document.getElementById(infoPanelId).innerHTML = $year;
